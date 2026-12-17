@@ -1,10 +1,10 @@
 # qiling-ai-sdk 0.5.4
 
-> 由 [器灵AI](https://toolsoul.daniu7.cn/?utm_source=github&utm_medium=repo_readme&utm_campaign=sdk)（ToolSouls）维护。
+> 由 [器灵AI](https://daniu7.cn/?utm_source=github&utm_medium=repo_readme&utm_campaign=sdk)（ToolSouls）维护。
 
 器灵AI官方 Python SDK，支持软件授权、套餐权益、设备与额度管理、API Key 快速授权、开放模型调用及任务查询。支持 Python 3.9+，基础功能仅使用标准库；官方OpenAI桥接为可选依赖，需要Python3.10+。
 
-[官网](https://toolsoul.daniu7.cn/?utm_source=github&utm_medium=repo_readme&utm_campaign=sdk) · [开放 API](https://toolsoul.daniu7.cn/apis?utm_source=github&utm_medium=repo_readme&utm_campaign=sdk) · [在线开发文档](https://867fas1f7s.apifox.cn/) · [AI 文档索引](https://867fas1f7s.apifox.cn/llms.txt) · [配套接入 Skills](https://github.com/ToolSouls/toolsoul-skill)
+[官网](https://daniu7.cn/?utm_source=github&utm_medium=repo_readme&utm_campaign=sdk) · [开放 API](https://daniu7.cn/apis?utm_source=github&utm_medium=repo_readme&utm_campaign=sdk) · [在线开发文档](https://867fas1f7s.apifox.cn/) · [AI 文档索引](https://867fas1f7s.apifox.cn/llms.txt) · [配套接入 Skills](https://github.com/ToolSouls/toolsoul-skill)
 
 接口已按 2026-10-21 的公开文档、当前服务规范及模型能力说明核对。官网链接用于访问网站；API 根地址由接入配置明确提供，SDK 不预设生产域名。
 
